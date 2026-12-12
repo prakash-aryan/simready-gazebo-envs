@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="stool_mobile_padded_vinyl_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0138 -0.0003 0.2798 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5220 0.5417 0.5597</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://stool_mobile_padded_vinyl_a01/meshes/stool_mobile_padded_vinyl_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

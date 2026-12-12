@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="barrier_gate_safety_a02">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0051 0.0000 0.8311 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>6.1061 0.4866 1.6622</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://barrier_gate_safety_a02/meshes/barrier_gate_safety_a02.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

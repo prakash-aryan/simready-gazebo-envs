@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="rack_h3m_s01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>1.6870 -0.6255 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0782 0.0965 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>1.6870 0.3828 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0782 0.0970 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>-1.6870 0.3828 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0782 0.0970 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>-1.6870 -0.6255 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0782 0.0965 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_4">
+        <pose>0.0000 -0.1221 1.7500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.4471 1.1262 2.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://rack_h3m_s01/meshes/rack_h3m_s01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

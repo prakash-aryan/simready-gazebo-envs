@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="furniture_workbench_modular_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0503 0.0503 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1008 0.1006 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>0.6108 1.2175 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1015 0.4458 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>0.6108 0.1090 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1015 0.2180 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>0.0503 1.3900 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1008 0.1007 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_4">
+        <pose>0.6382 0.6154 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1483 0.3471 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_5">
+        <pose>0.0763 0.7204 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0300 0.0500 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_6">
+        <pose>0.3564 0.7204 1.2749 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.7120 1.4455 1.5498</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://furniture_workbench_modular_a01/meshes/furniture_workbench_modular_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

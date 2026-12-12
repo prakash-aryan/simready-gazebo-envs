@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="equipment_mechanic_tool_cart_g01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 0.3135 0.2150 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3573 0.0808 0.4289</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>0.0000 -0.3127 0.2150 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3573 0.0824 0.4289</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>0.0070 0.3871 0.6049 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3714 0.1767 0.3509</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>0.0070 -0.3630 0.6049 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3714 0.1284 0.3509</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://equipment_mechanic_tool_cart_g01/meshes/equipment_mechanic_tool_cart_g01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

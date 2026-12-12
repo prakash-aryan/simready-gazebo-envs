@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="equipment_bench_vise_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0458 0.0003 0.0902 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3244 0.2328 0.1803</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://equipment_bench_vise_a01/meshes/equipment_bench_vise_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

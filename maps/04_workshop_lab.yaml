@@ -1,0 +1,7 @@
+image: 04_workshop_lab.pgm
+mode: trinary
+resolution: 0.05
+origin: [-5.4000, -4.4000, 0.0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25

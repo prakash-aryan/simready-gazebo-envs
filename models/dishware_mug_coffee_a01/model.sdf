@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="dishware_mug_coffee_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>-0.0199 0.0000 0.0486 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1208 0.0810 0.0972</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://dishware_mug_coffee_a01/meshes/dishware_mug_coffee_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

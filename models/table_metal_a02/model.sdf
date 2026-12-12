@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="table_metal_a02">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>-0.0032 -0.0007 1.2376 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.8665 2.0612 2.4752</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://table_metal_a02/meshes/table_metal_a02.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

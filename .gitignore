@@ -1,0 +1,15 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Downloaded raw NVIDIA SimReady USD packages (regenerate via scripts/fetch_simready.py)
+assets_simready/
+
+# Editor and OS files
+.DS_Store
+*.swp
+*.swo
+/tmp/

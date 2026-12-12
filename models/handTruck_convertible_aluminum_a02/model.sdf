@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="handTruck_convertible_aluminum_a02">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 0.1352 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5093 0.5203 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>-0.0000 0.7502 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.4451 0.2815 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>-0.0000 0.8490 0.7486 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.4256 0.1799 0.4972</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://handTruck_convertible_aluminum_a02/meshes/handTruck_convertible_aluminum_a02.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

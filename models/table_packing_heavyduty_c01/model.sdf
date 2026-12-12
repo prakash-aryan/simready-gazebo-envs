@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="table_packing_heavyduty_c01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>-0.8688 -0.3293 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0788 0.1032 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>-0.8688 0.3295 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0788 0.1032 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>0.8688 -0.3293 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0788 0.1032 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>0.8688 0.3295 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0788 0.1032 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_4">
+        <pose>-0.8715 0.0001 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0452 0.0394 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_5">
+        <pose>0.8715 0.0001 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0452 0.0394 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_6">
+        <pose>0.0000 -0.0000 0.7470 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.8288 1.2195 0.4941</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://table_packing_heavyduty_c01/meshes/table_packing_heavyduty_c01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

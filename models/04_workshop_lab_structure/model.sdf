@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="04_workshop_lab_structure">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 0.0000 -0.0500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>9.8000 7.8000 0.1000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>0.0000 3.9900 1.5500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>10.1600 0.1800 3.1000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>0.0000 -3.9900 1.5500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>10.1600 0.1800 3.1000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>-4.9900 0.0000 1.5500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1800 7.8000 3.1000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_4">
+        <pose>4.9900 0.0000 1.5500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1800 7.8000 3.1000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_5">
+        <pose>-2.7000 -1.6000 1.3600 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1400 0.1400 2.7200</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_6">
+        <pose>0.8000 -1.6000 1.3600 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1400 0.1400 2.7200</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_7">
+        <pose>0.8000 1.3000 1.3600 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1400 0.1400 2.7200</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_8">
+        <pose>-2.7000 1.3000 1.3600 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1400 0.1400 2.7200</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://04_workshop_lab_structure/meshes/04_workshop_lab_structure.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

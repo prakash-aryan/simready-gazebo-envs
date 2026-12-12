@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="fireExtinguisher_abc_a03">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>-0.0071 -0.0060 0.2724 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1441 0.1920 0.5448</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://fireExtinguisher_abc_a03/meshes/fireExtinguisher_abc_a03.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="kitchenware_bowl_b01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 0.0000 0.0300 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.1299 0.1299 0.0600</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://kitchenware_bowl_b01/meshes/kitchenware_bowl_b01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

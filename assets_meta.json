@@ -1,0 +1,1684 @@
+{
+  "appliance_microwave_a01": {
+    "package": "appliance_microwave_a01",
+    "usd": "appliance_microwave_a01/simready_usd/sm_appliance_microwave_a01_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.22001,
+      -0.335,
+      0.0
+    ],
+    "max": [
+      0.18926,
+      0.335,
+      0.37436
+    ],
+    "size": [
+      0.40926,
+      0.67,
+      0.37436
+    ],
+    "visual_meshes": 6,
+    "visual_triangles": 220182
+  },
+  "appliance_refrigerator_a01": {
+    "package": "appliance_refrigerator_a01",
+    "usd": "appliance_refrigerator_a01/simready_usd/sm_appliance_refrigerator_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.36714,
+      -0.45339,
+      0.00026
+    ],
+    "max": [
+      0.36861,
+      0.45325,
+      1.73505
+    ],
+    "size": [
+      0.73574,
+      0.90664,
+      1.73479
+    ],
+    "visual_meshes": 18,
+    "visual_triangles": 232329
+  },
+  "barrier_fence_metal_a02": {
+    "package": "barrier_fence_metal_a02",
+    "usd": "barrier_fence_metal_a02/simready_usd/sm_barrier_fence_metal_a02_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.11494,
+      -0.115,
+      7e-05
+    ],
+    "max": [
+      1.11486,
+      0.115,
+      1.07185
+    ],
+    "size": [
+      1.2298,
+      0.23,
+      1.07178
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 3388
+  },
+  "barrier_gate_safety_a02": {
+    "package": "barrier_gate_safety_a02",
+    "usd": "barrier_gate_safety_a02/simready_usd/sm_barrier_gate_safety_a02_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -3.04797,
+      -0.24329,
+      -0.0
+    ],
+    "max": [
+      3.05809,
+      0.24329,
+      1.66215
+    ],
+    "size": [
+      6.10606,
+      0.48658,
+      1.66215
+    ],
+    "visual_meshes": 13,
+    "visual_triangles": 207938
+  },
+  "bed_hospital_standard_a02": {
+    "package": "bed_hospital_standard_a02",
+    "usd": "bed_hospital_standard_a02/simready_usd/sm_bed_hospital_standard_a02_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -1.1844,
+      -0.5249,
+      0.00017
+    ],
+    "max": [
+      1.17316,
+      0.50348,
+      0.88627
+    ],
+    "size": [
+      2.35756,
+      1.02838,
+      0.8861
+    ],
+    "visual_meshes": 11,
+    "visual_triangles": 1088164
+  },
+  "box_cardboard_a01": {
+    "package": "box_cardboard_a01",
+    "usd": "box_cardboard_a01/simready_usd/sm_box_cardboard_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.34972,
+      -0.26058,
+      0.0
+    ],
+    "max": [
+      0.34972,
+      0.26057,
+      0.50993
+    ],
+    "size": [
+      0.69944,
+      0.52115,
+      0.50993
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 554
+  },
+  "box_cardboard_b01": {
+    "package": "box_cardboard_b01",
+    "usd": "box_cardboard_b01/simready_usd/sm_box_cardboard_b01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.25514,
+      -0.25497,
+      0.00119
+    ],
+    "max": [
+      0.25514,
+      0.25497,
+      0.52186
+    ],
+    "size": [
+      0.51028,
+      0.50994,
+      0.52067
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 560
+  },
+  "box_corrugated_brown_b07": {
+    "package": "box_corrugated_brown_b07",
+    "usd": "box_corrugated_brown_b07/simready_usd/sm_box_corrugated_brown_b07_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.12552,
+      -0.12697,
+      0.0
+    ],
+    "max": [
+      0.12532,
+      0.12718,
+      0.25206
+    ],
+    "size": [
+      0.25084,
+      0.25415,
+      0.25206
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 15589
+  },
+  "box_paper_office_burgundy_a01": {
+    "package": "box_paper_office_burgundy_a01",
+    "usd": "box_paper_office_burgundy_a01/simready_usd/sm_box_paper_office_burgundy_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.10623,
+      -0.15334,
+      0.0
+    ],
+    "max": [
+      0.10623,
+      0.15326,
+      0.241
+    ],
+    "size": [
+      0.21246,
+      0.3066,
+      0.241
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 2074
+  },
+  "cabinet_drum_flammable_a02": {
+    "package": "cabinet_drum_flammable_a02",
+    "usd": "cabinet_drum_flammable_a02/simready_usd/sm_cabinet_drum_flammable_a02_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.43453,
+      -0.44985,
+      0.0
+    ],
+    "max": [
+      0.43453,
+      0.43362,
+      1.651
+    ],
+    "size": [
+      0.86905,
+      0.88347,
+      1.651
+    ],
+    "visual_meshes": 8,
+    "visual_triangles": 185480
+  },
+  "cabinet_file_b04": {
+    "package": "cabinet_file_b04",
+    "usd": "cabinet_file_b04/simready_usd/sm_cabinet_file_b04_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.18654,
+      -0.26422,
+      0.0
+    ],
+    "max": [
+      0.18654,
+      0.26422,
+      2.00027
+    ],
+    "size": [
+      0.37309,
+      0.52845,
+      2.00027
+    ],
+    "visual_meshes": 3,
+    "visual_triangles": 14556
+  },
+  "cart_computer_a01": {
+    "package": "cart_computer_a01",
+    "usd": "cart_computer_a01/simready_usd/sm_cart_computer_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.30917,
+      -0.37058,
+      -0.0
+    ],
+    "max": [
+      0.30917,
+      0.37058,
+      1.08224
+    ],
+    "size": [
+      0.61835,
+      0.74116,
+      1.08224
+    ],
+    "visual_meshes": 10,
+    "visual_triangles": 185498
+  },
+  "chair_office_amf_black_a01": {
+    "package": "chair_office_amf_black_a01",
+    "usd": "chair_office_amf_black_a01/simready_usd/sm_chair_office_amf_black_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.26986,
+      -0.28614,
+      0.0
+    ],
+    "max": [
+      0.26986,
+      0.28614,
+      0.8096
+    ],
+    "size": [
+      0.53972,
+      0.57228,
+      0.8096
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 32253
+  },
+  "chair_office_fabric_manager_a01": {
+    "package": "chair_office_fabric_manager_a01",
+    "usd": "chair_office_fabric_manager_a01/simready_usd/sm_chair_office_fabric_manager_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.31091,
+      -0.34949,
+      -0.00186
+    ],
+    "max": [
+      0.311,
+      0.35649,
+      1.08874
+    ],
+    "size": [
+      0.62191,
+      0.70598,
+      1.0906
+    ],
+    "visual_meshes": 13,
+    "visual_triangles": 91432
+  },
+  "cleaning_trashCan_a01": {
+    "package": "cleaning_trashCan_a01",
+    "usd": "cleaning_trashCan_a01/simready_usd/sm_cleaning_trashCan_a01_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.13194,
+      -0.11742,
+      8e-05
+    ],
+    "max": [
+      0.15447,
+      0.11741,
+      0.34047
+    ],
+    "size": [
+      0.28642,
+      0.23483,
+      0.3404
+    ],
+    "visual_meshes": 5,
+    "visual_triangles": 31674
+  },
+  "cleaning_wetFloorSign_folding_a01": {
+    "package": "cleaning_wetFloorSign_folding_a01",
+    "usd": "cleaning_wetFloorSign_folding_a01/simready_usd/sm_cleaning_wetFloorSign_folding_a01_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.12025,
+      -0.13967,
+      0.00019
+    ],
+    "max": [
+      0.12025,
+      0.13968,
+      0.63518
+    ],
+    "size": [
+      0.24049,
+      0.27935,
+      0.63499
+    ],
+    "visual_meshes": 2,
+    "visual_triangles": 65500
+  },
+  "computer_keyboard_a01": {
+    "package": "computer_keyboard_a01",
+    "usd": "computer_keyboard_a01/simready_usd/sm_computer_keyboard_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.221,
+      -0.07033,
+      0.0
+    ],
+    "max": [
+      0.221,
+      0.07167,
+      0.02023
+    ],
+    "size": [
+      0.442,
+      0.142,
+      0.02023
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 27378
+  },
+  "computer_monitor_office_a01": {
+    "package": "computer_monitor_office_a01",
+    "usd": "computer_monitor_office_a01/simready_usd/sm_computer_monitor_office_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.271,
+      -0.08611,
+      0.0
+    ],
+    "max": [
+      0.271,
+      0.08611,
+      0.3942
+    ],
+    "size": [
+      0.542,
+      0.17222,
+      0.3942
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 10867
+  },
+  "computer_printer_office_a01": {
+    "package": "computer_printer_office_a01",
+    "usd": "computer_printer_office_a01/simready_usd/sm_computer_printer_office_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.20322,
+      -0.25549,
+      0.0
+    ],
+    "max": [
+      0.20322,
+      0.25557,
+      0.42833
+    ],
+    "size": [
+      0.40645,
+      0.51107,
+      0.42833
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 28523
+  },
+  "construction_trafficCone_18inch_a01": {
+    "package": "construction_trafficCone_18inch_a01",
+    "usd": "construction_trafficCone_18inch_a01/simready_usd/sm_construction_trafficCone_18inch_a01_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.12838,
+      -0.12837,
+      1e-05
+    ],
+    "max": [
+      0.12841,
+      0.12842,
+      0.45671
+    ],
+    "size": [
+      0.25679,
+      0.25679,
+      0.4567
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 16788
+  },
+  "container_system_sterilising_b01": {
+    "package": "container_system_sterilising_b01",
+    "usd": "container_system_sterilising_b01/simready_usd/sm_container_system_sterilising_b01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.2125,
+      -0.13999,
+      0.0
+    ],
+    "max": [
+      0.2125,
+      0.14,
+      0.04978
+    ],
+    "size": [
+      0.425,
+      0.27999,
+      0.04978
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 6448
+  },
+  "conveyor_belt_a02": {
+    "package": "conveyor_belt_a02",
+    "usd": "conveyor_belt_a02/simready_usd/sm_conveyor_belt_a02_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.00319,
+      -9e-05,
+      0.00011
+    ],
+    "max": [
+      2.09754,
+      2.07134,
+      1.16644
+    ],
+    "size": [
+      2.10073,
+      2.07142,
+      1.16633
+    ],
+    "visual_meshes": 29,
+    "visual_triangles": 289480
+  },
+  "crate_blue_a01": {
+    "package": "crate_blue_a01",
+    "usd": "crate_blue_a01/simready_usd/sm_crate_blue_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.30257,
+      -0.20257,
+      8e-05
+    ],
+    "max": [
+      0.30257,
+      0.20257,
+      0.2533
+    ],
+    "size": [
+      0.60513,
+      0.40513,
+      0.25322
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 60744
+  },
+  "crate_green_a01": {
+    "package": "crate_green_a01",
+    "usd": "crate_green_a01/simready_usd/sm_crate_green_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.30257,
+      -0.20257,
+      0.00149
+    ],
+    "max": [
+      0.30257,
+      0.20257,
+      0.25471
+    ],
+    "size": [
+      0.60513,
+      0.40513,
+      0.25322
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 60744
+  },
+  "crate_red_a01": {
+    "package": "crate_red_a01",
+    "usd": "crate_red_a01/simready_usd/sm_crate_red_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.30257,
+      -0.20257,
+      0.00116
+    ],
+    "max": [
+      0.30257,
+      0.20257,
+      0.25438
+    ],
+    "size": [
+      0.60513,
+      0.40513,
+      0.25322
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 60744
+  },
+  "crate_yellow_a01": {
+    "package": "crate_yellow_a01",
+    "usd": "crate_yellow_a01/simready_usd/sm_crate_yellow_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.30257,
+      -0.20257,
+      1e-05
+    ],
+    "max": [
+      0.30257,
+      0.20257,
+      0.25323
+    ],
+    "size": [
+      0.60513,
+      0.40513,
+      0.25322
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 60744
+  },
+  "decor_book_b05": {
+    "package": "decor_book_b05",
+    "usd": "decor_book_b05/simready_usd/sm_decor_book_b05_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.12722,
+      -0.09718,
+      1e-05
+    ],
+    "max": [
+      0.12722,
+      0.09718,
+      0.02975
+    ],
+    "size": [
+      0.25443,
+      0.19435,
+      0.02974
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 5848
+  },
+  "desk_a01": {
+    "package": "desk_a01",
+    "usd": "desk_a01/simready_usd/sm_desk_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.401,
+      -0.901,
+      0.00053
+    ],
+    "max": [
+      0.401,
+      0.901,
+      0.75969
+    ],
+    "size": [
+      0.802,
+      1.802,
+      0.75915
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 277118
+  },
+  "dishware_coffeeMaker_enamel_old_a01": {
+    "package": "dishware_coffeeMaker_enamel_old_a01",
+    "usd": "dishware_coffeeMaker_enamel_old_a01/simready_usd/sm_dishware_coffeeMaker_enamel_old_a01_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.06587,
+      -0.14585,
+      3e-05
+    ],
+    "max": [
+      0.06586,
+      0.12429,
+      0.2995
+    ],
+    "size": [
+      0.13173,
+      0.27014,
+      0.29948
+    ],
+    "visual_meshes": 3,
+    "visual_triangles": 169420
+  },
+  "dishware_mug_coffee_a01": {
+    "package": "dishware_mug_coffee_a01",
+    "usd": "dishware_mug_coffee_a01/simready_usd/sm_dishware_mug_coffee_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.08026,
+      -0.0405,
+      0.0
+    ],
+    "max": [
+      0.0405,
+      0.0405,
+      0.09715
+    ],
+    "size": [
+      0.12076,
+      0.081,
+      0.09715
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 11766
+  },
+  "drum_plastic_blue_a01": {
+    "package": "drum_plastic_blue_a01",
+    "usd": "drum_plastic_blue_a01/simready_usd/sm_drum_plastic_blue_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.14137,
+      -0.14212,
+      0.00028
+    ],
+    "max": [
+      0.14137,
+      0.14212,
+      0.3869
+    ],
+    "size": [
+      0.28274,
+      0.28425,
+      0.38662
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 27858
+  },
+  "equipment_bench_vise_a01": {
+    "package": "equipment_bench_vise_a01",
+    "usd": "equipment_bench_vise_a01/simready_usd/sm_equipment_bench_vise_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.11641,
+      -0.11604,
+      8e-05
+    ],
+    "max": [
+      0.20797,
+      0.11673,
+      0.18035
+    ],
+    "size": [
+      0.32438,
+      0.23278,
+      0.18027
+    ],
+    "visual_meshes": 5,
+    "visual_triangles": 106162
+  },
+  "equipment_mechanic_tool_cart_g01": {
+    "package": "equipment_mechanic_tool_cart_g01",
+    "usd": "equipment_mechanic_tool_cart_g01/simready_usd/sm_equipment_mechanic_tool_cart_g01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.17864,
+      -0.42716,
+      0.00051
+    ],
+    "max": [
+      0.19273,
+      0.47547,
+      0.78037
+    ],
+    "size": [
+      0.37137,
+      0.90263,
+      0.77986
+    ],
+    "visual_meshes": 9,
+    "visual_triangles": 676120
+  },
+  "equipment_utility_cart_e01": {
+    "package": "equipment_utility_cart_e01",
+    "usd": "equipment_utility_cart_e01/simready_usd/sm_equipment_utility_cart_e01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.40116,
+      -0.20608,
+      1e-05
+    ],
+    "max": [
+      0.45281,
+      0.20608,
+      0.90722
+    ],
+    "size": [
+      0.85397,
+      0.41216,
+      0.90721
+    ],
+    "visual_meshes": 11,
+    "visual_triangles": 347783
+  },
+  "fireExtinguisher_abc_a03": {
+    "package": "fireExtinguisher_abc_a03",
+    "usd": "fireExtinguisher_abc_a03/simready_usd/sm_fireExtinguisher_abc_a03_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.0792,
+      -0.10195,
+      0.0
+    ],
+    "max": [
+      0.06492,
+      0.09001,
+      0.54485
+    ],
+    "size": [
+      0.14412,
+      0.19195,
+      0.54485
+    ],
+    "visual_meshes": 2,
+    "visual_triangles": 109112
+  },
+  "fixture_ceilingLamp_tube_a02": {
+    "package": "fixture_ceilingLamp_tube_a02",
+    "usd": "fixture_ceilingLamp_tube_a02/simready_usd/sm_fixture_ceilingLamp_tube_a02_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.12985,
+      -0.84021,
+      0.00142
+    ],
+    "max": [
+      0.12985,
+      0.83453,
+      0.41194
+    ],
+    "size": [
+      0.25969,
+      1.67475,
+      0.41051
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 194704
+  },
+  "furniture_chair_wooden_old_a01": {
+    "package": "furniture_chair_wooden_old_a01",
+    "usd": "furniture_chair_wooden_old_a01/simready_usd/sm_furniture_chair_wooden_old_a01_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.30786,
+      -0.22462,
+      0.00045
+    ],
+    "max": [
+      0.24268,
+      0.22493,
+      0.91168
+    ],
+    "size": [
+      0.55053,
+      0.44955,
+      0.91124
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 36786
+  },
+  "furniture_couch_a01": {
+    "package": "furniture_couch_a01",
+    "usd": "furniture_couch_a01/simready_usd/sm_furniture_couch_a01_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.44293,
+      -1.14152,
+      0.0013
+    ],
+    "max": [
+      0.44931,
+      1.14287,
+      0.87349
+    ],
+    "size": [
+      0.89224,
+      2.2844,
+      0.87219
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 613958
+  },
+  "furniture_counter_coffeeStation_a01": {
+    "package": "furniture_counter_coffeeStation_a01",
+    "usd": "furniture_counter_coffeeStation_a01/simready_usd/sm_furniture_counter_coffeeStation_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.33,
+      -0.85,
+      0.0
+    ],
+    "max": [
+      0.32,
+      0.85,
+      2.0
+    ],
+    "size": [
+      0.65,
+      1.7,
+      2.0
+    ],
+    "visual_meshes": 14,
+    "visual_triangles": 282012
+  },
+  "furniture_highstool_a01": {
+    "package": "furniture_highstool_a01",
+    "usd": "furniture_highstool_a01/simready_usd/sm_furniture_highstool_a01_01.usda",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.16696,
+      -0.16677,
+      0.00082
+    ],
+    "max": [
+      0.16697,
+      0.16677,
+      0.70084
+    ],
+    "size": [
+      0.33393,
+      0.33354,
+      0.70002
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 106690
+  },
+  "furniture_workbench_modular_a01": {
+    "package": "furniture_workbench_modular_a01",
+    "usd": "furniture_workbench_modular_a01/simready_usd/sm_furniture_workbench_modular_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.00158,
+      -0.00234,
+      1e-05
+    ],
+    "max": [
+      0.71237,
+      1.44312,
+      2.0498
+    ],
+    "size": [
+      0.71396,
+      1.44546,
+      2.04979
+    ],
+    "visual_meshes": 3,
+    "visual_triangles": 90358
+  },
+  "handTruck_convertible_aluminum_a02": {
+    "package": "handTruck_convertible_aluminum_a02",
+    "usd": "handTruck_convertible_aluminum_a02/simready_usd/sm_handTruck_convertible_aluminum_a02_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.25467,
+      -0.12496,
+      0.0
+    ],
+    "max": [
+      0.25467,
+      0.93895,
+      0.99721
+    ],
+    "size": [
+      0.50933,
+      1.06392,
+      0.99721
+    ],
+    "visual_meshes": 9,
+    "visual_triangles": 159084
+  },
+  "kitchenware_bowl_b01": {
+    "package": "kitchenware_bowl_b01",
+    "usd": "kitchenware_bowl_b01/simready_usd/sm_kitchenware_bowl_b01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.08649,
+      -0.08649,
+      0.0
+    ],
+    "max": [
+      0.08649,
+      0.08649,
+      0.06
+    ],
+    "size": [
+      0.17297,
+      0.17297,
+      0.06
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 5360
+  },
+  "kitchenware_cup_a01": {
+    "package": "kitchenware_cup_a01",
+    "usd": "kitchenware_cup_a01/simready_usd/sm_kitchenware_cup_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.04034,
+      -0.04034,
+      0.0
+    ],
+    "max": [
+      0.04034,
+      0.04034,
+      0.12563
+    ],
+    "size": [
+      0.08067,
+      0.08067,
+      0.12563
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 3200
+  },
+  "palletJack_heavyDuty_a01": {
+    "package": "palletJack_heavyDuty_a01",
+    "usd": "palletJack_heavyDuty_a01/simready_usd/sm_palletJack_heavyDuty_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.34029,
+      -1.46481,
+      0.0
+    ],
+    "max": [
+      0.34033,
+      0.13639,
+      1.20104
+    ],
+    "size": [
+      0.68062,
+      1.6012,
+      1.20104
+    ],
+    "visual_meshes": 9,
+    "visual_triangles": 380248
+  },
+  "pallet_a01": {
+    "package": "pallet_a01",
+    "usd": "pallet_a01/simready_usd/sm_pallet_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.6021,
+      -0.40019,
+      0.0
+    ],
+    "max": [
+      0.6021,
+      0.40019,
+      0.20865
+    ],
+    "size": [
+      1.2042,
+      0.80039,
+      0.20865
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 2052
+  },
+  "pallet_composition_a13": {
+    "package": "pallet_composition_a13",
+    "usd": "pallet_composition_a13/simready_usd/sm_pallet_composition_a13_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.50012,
+      -0.6,
+      0.00043
+    ],
+    "max": [
+      0.50012,
+      0.6179,
+      1.04476
+    ],
+    "size": [
+      1.00023,
+      1.2179,
+      1.04433
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 68432
+  },
+  "rack_h3m_s01": {
+    "package": "rack_h3m_s01",
+    "usd": "rack_h3m_s01/simready_usd/sm_rack_h3m_s01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -1.74277,
+      -0.7187,
+      -0.0
+    ],
+    "max": [
+      1.74277,
+      0.47618,
+      2.99998
+    ],
+    "size": [
+      3.48553,
+      1.19488,
+      2.99998
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 301384
+  },
+  "rack_large_empty_a01": {
+    "package": "rack_large_empty_a01",
+    "usd": "rack_large_empty_a01/simready_usd/sm_rack_large_empty_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -1.99999,
+      -1.03329,
+      0.0
+    ],
+    "max": [
+      1.99999,
+      1.03329,
+      3.01
+    ],
+    "size": [
+      3.99998,
+      2.06658,
+      3.01
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 44104
+  },
+  "screen_hospital_b01": {
+    "package": "screen_hospital_b01",
+    "usd": "screen_hospital_b01/simready_usd/sm_screen_hospital_b01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      0.0,
+      -1.69859,
+      0.04759
+    ],
+    "max": [
+      3.23854,
+      1.6029,
+      3.5
+    ],
+    "size": [
+      3.23854,
+      3.30149,
+      3.45241
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 566216
+  },
+  "sign_floor_movable_a01": {
+    "package": "sign_floor_movable_a01",
+    "usd": "sign_floor_movable_a01/simready_usd/sm_sign_floor_movable_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.19247,
+      -0.21847,
+      0.00023
+    ],
+    "max": [
+      0.19247,
+      0.19247,
+      1.29686
+    ],
+    "size": [
+      0.38494,
+      0.41095,
+      1.29663
+    ],
+    "visual_meshes": 11,
+    "visual_triangles": 174236
+  },
+  "sign_hospital_board_a01": {
+    "package": "sign_hospital_board_a01",
+    "usd": "sign_hospital_board_a01/simready_usd/sm_sign_hospital_board_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.00599,
+      -1.00616,
+      0.00269
+    ],
+    "max": [
+      0.00601,
+      1.00616,
+      0.80445
+    ],
+    "size": [
+      0.012,
+      2.01233,
+      0.80176
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 9452
+  },
+  "sign_hospital_doNotEnter_a01": {
+    "package": "sign_hospital_doNotEnter_a01",
+    "usd": "sign_hospital_doNotEnter_a01/simready_usd/sm_sign_hospital_doNotEnter_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.0,
+      -0.21145,
+      -6e-05
+    ],
+    "max": [
+      0.04813,
+      0.21145,
+      0.20539
+    ],
+    "size": [
+      0.04813,
+      0.42291,
+      0.20545
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 5920
+  },
+  "sign_hospital_sidewall_a01": {
+    "package": "sign_hospital_sidewall_a01",
+    "usd": "sign_hospital_sidewall_a01/simready_usd/sm_sign_hospital_sidewall_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.01223,
+      -0.31424,
+      0.0
+    ],
+    "max": [
+      0.01223,
+      0.0,
+      0.26
+    ],
+    "size": [
+      0.02447,
+      0.31424,
+      0.26
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 14184
+  },
+  "stool_mobile_padded_vinyl_a01": {
+    "package": "stool_mobile_padded_vinyl_a01",
+    "usd": "stool_mobile_padded_vinyl_a01/simready_usd/sm_stool_mobile_padded_vinyl_a01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.24722,
+      -0.2712,
+      0.0
+    ],
+    "max": [
+      0.27476,
+      0.27055,
+      0.55966
+    ],
+    "size": [
+      0.52198,
+      0.54175,
+      0.55966
+    ],
+    "visual_meshes": 13,
+    "visual_triangles": 68143
+  },
+  "table_metal_a02": {
+    "package": "table_metal_a02",
+    "usd": "table_metal_a02/simready_usd/sm_table_metal_a02_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.43641,
+      -1.03131,
+      0.0
+    ],
+    "max": [
+      0.43009,
+      1.02986,
+      2.47517
+    ],
+    "size": [
+      0.8665,
+      2.06117,
+      2.47517
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 1007485
+  },
+  "table_packing_heavyduty_c01": {
+    "package": "table_packing_heavyduty_c01",
+    "usd": "table_packing_heavyduty_c01/simready_usd/sm_table_packing_heavyduty_c01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.93345,
+      -0.60974,
+      0.0
+    ],
+    "max": [
+      0.93345,
+      0.60974,
+      0.99405
+    ],
+    "size": [
+      1.8669,
+      1.21948,
+      0.99405
+    ],
+    "visual_meshes": 1,
+    "visual_triangles": 98594
+  },
+  "ultrasound_b01": {
+    "package": "ultrasound_b01",
+    "usd": "ultrasound_b01/simready_usd/sm_ultrasound_b01_01.usd",
+    "default_prim": "/RootNode",
+    "up_axis": "Z",
+    "meters_per_unit": 1.0,
+    "variants": [
+      "MuJoCo",
+      "Newton",
+      "PhysX"
+    ],
+    "min": [
+      -0.06005,
+      -0.18932,
+      -0.0
+    ],
+    "max": [
+      0.30438,
+      0.18916,
+      0.35164
+    ],
+    "size": [
+      0.36443,
+      0.37847,
+      0.35165
+    ],
+    "visual_meshes": 126,
+    "visual_triangles": 211776
+  }
+}

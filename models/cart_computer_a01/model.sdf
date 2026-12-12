@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="cart_computer_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0131 0.3043 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5921 0.1223 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>0.0131 -0.3090 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.5921 0.1231 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>-0.0026 -0.2677 0.7911 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.6131 0.1173 0.5822</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>-0.0026 0.3326 0.7911 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.6131 0.0760 0.5822</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://cart_computer_a01/meshes/cart_computer_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

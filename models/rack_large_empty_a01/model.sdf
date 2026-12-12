@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="rack_large_empty_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 0.9660 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>4.0000 0.1347 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>-0.0000 -0.9662 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>4.0000 0.1342 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>-0.0000 -0.9662 1.7550 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>4.0000 0.1342 2.5100</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>0.0000 0.9660 1.7550 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>4.0000 0.1347 2.5100</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://rack_large_empty_a01/meshes/rack_large_empty_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="furniture_highstool_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 -0.0000 0.1933 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3306 0.3303 0.3850</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>0.0000 0.0000 0.5433 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3054 0.3054 0.3150</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://furniture_highstool_a01/meshes/furniture_highstool_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

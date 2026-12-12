@@ -1,0 +1,212 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="03_office">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+
+    <scene>
+      <ambient>0.28 0.28 0.28 1.0</ambient>
+      <background>0.74 0.81 0.88 1.0</background>
+      <shadows>true</shadows>
+      <grid>false</grid>
+    </scene>
+
+    <light type="directional" name="Sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 12 0 0 0</pose>
+      <diffuse>0.550 0.539 0.517 1</diffuse>
+      <specular>0.15 0.15 0.15 1</specular>
+      <attenuation><range>1000</range><constant>0.9</constant><linear>0.01</linear><quadratic>0.001</quadratic></attenuation>
+      <direction>-0.2777 0.4384 -0.8548</direction>
+    </light>
+    <light type="point" name="pt_CeilingLight_0_1">
+      <cast_shadows>false</cast_shadows>
+      <pose>-2.4000 -1.6720 3.4000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_1_2">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.4000 -1.6720 3.4000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_2_3">
+      <cast_shadows>false</cast_shadows>
+      <pose>-2.4000 1.6720 3.4000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_3_4">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.4000 1.6720 3.4000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+
+    <include>
+      <uri>model://03_office_structure</uri>
+      <name>03_office_structure</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://decor_book_b05</uri>
+      <name>decor_book_b05_00</name>
+      <pose>2.8500 2.2500 0.7500 0.0000 0.0000 0.2094</pose>
+    </include>
+    <include>
+      <uri>model://dishware_mug_coffee_a01</uri>
+      <name>dishware_mug_coffee_a01_00</name>
+      <pose>3.3163 2.4114 0.7500 0.0000 0.0000 0.6109</pose>
+    </include>
+    <include>
+      <uri>model://chair_office_amf_black_a01</uri>
+      <name>chair_office_amf_black_a01_00</name>
+      <pose>2.5500 1.3800 0.0000 0.0000 0.0000 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://chair_office_amf_black_a01</uri>
+      <name>chair_office_amf_black_a01_01</name>
+      <pose>3.3500 1.3800 0.0000 0.0000 0.0000 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://chair_office_amf_black_a01</uri>
+      <name>chair_office_amf_black_a01_02</name>
+      <pose>2.5500 3.1200 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://chair_office_amf_black_a01</uri>
+      <name>chair_office_amf_black_a01_03</name>
+      <pose>3.3500 3.1200 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://desk_a01</uri>
+      <name>desk_a01_00</name>
+      <pose>-1.8000 0.0000 -0.0005 0.0000 0.0000 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://computer_monitor_office_a01</uri>
+      <name>computer_monitor_office_a01_00</name>
+      <pose>-1.6200 0.4500 0.7550 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://computer_keyboard_a01</uri>
+      <name>computer_keyboard_a01_00</name>
+      <pose>-1.9193 0.4500 0.7550 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://computer_monitor_office_a01</uri>
+      <name>computer_monitor_office_a01_01</name>
+      <pose>-1.6200 -0.4500 0.7550 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://computer_keyboard_a01</uri>
+      <name>computer_keyboard_a01_01</name>
+      <pose>-1.9193 -0.4500 0.7550 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://chair_office_fabric_manager_a01</uri>
+      <name>chair_office_fabric_manager_a01_00</name>
+      <pose>-2.6165 0.4500 0.0019 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://chair_office_fabric_manager_a01</uri>
+      <name>chair_office_fabric_manager_a01_01</name>
+      <pose>-2.6165 -0.4500 0.0019 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://desk_a01</uri>
+      <name>desk_a01_01</name>
+      <pose>-0.9000 0.0000 -0.0005 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://computer_monitor_office_a01</uri>
+      <name>computer_monitor_office_a01_02</name>
+      <pose>-1.0800 0.4500 0.7550 0.0000 0.0000 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://computer_keyboard_a01</uri>
+      <name>computer_keyboard_a01_02</name>
+      <pose>-0.7807 0.4500 0.7550 0.0000 0.0000 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://computer_monitor_office_a01</uri>
+      <name>computer_monitor_office_a01_03</name>
+      <pose>-1.0800 -0.4500 0.7550 0.0000 0.0000 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://dishware_mug_coffee_a01</uri>
+      <name>dishware_mug_coffee_a01_01</name>
+      <pose>-0.7613 -0.4432 0.7550 0.0000 0.0000 0.3491</pose>
+    </include>
+    <include>
+      <uri>model://chair_office_fabric_manager_a01</uri>
+      <name>chair_office_fabric_manager_a01_02</name>
+      <pose>-0.0835 0.4500 0.0019 0.0000 0.0000 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://chair_office_fabric_manager_a01</uri>
+      <name>chair_office_fabric_manager_a01_03</name>
+      <pose>-0.0835 -0.4500 0.0019 0.0000 0.0000 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://cabinet_file_b04</uri>
+      <name>cabinet_file_b04_00</name>
+      <pose>-4.4500 3.3500 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://cabinet_file_b04</uri>
+      <name>cabinet_file_b04_01</name>
+      <pose>-4.4500 2.7500 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://table_packing_heavyduty_c01</uri>
+      <name>table_packing_heavyduty_c01_00</name>
+      <pose>-4.0500 1.5000 0.0000 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://computer_printer_office_a01</uri>
+      <name>computer_printer_office_a01_00</name>
+      <pose>-4.0500 1.8500 0.9550 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://box_paper_office_burgundy_a01</uri>
+      <name>box_paper_office_burgundy_a01_00</name>
+      <pose>-4.0500 1.0500 0.9550 0.0000 0.0000 0.2618</pose>
+    </include>
+    <include>
+      <uri>model://cleaning_trashCan_a01</uri>
+      <name>cleaning_trashCan_a01_00</name>
+      <pose>-4.4613 -0.1500 -0.0001 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://furniture_couch_a01</uri>
+      <name>furniture_couch_a01_00</name>
+      <pose>4.1532 -2.0493 -0.0013 0.0000 0.0000 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://decor_book_b05</uri>
+      <name>decor_book_b05_01</name>
+      <pose>2.8500 -1.8000 0.4400 0.0000 0.0000 -0.2618</pose>
+    </include>
+    <include>
+      <uri>model://dishware_mug_coffee_a01</uri>
+      <name>dishware_mug_coffee_a01_02</name>
+      <pose>2.8680 -2.2916 0.4400 0.0000 0.0000 0.4363</pose>
+    </include>
+  </world>
+</sdf>

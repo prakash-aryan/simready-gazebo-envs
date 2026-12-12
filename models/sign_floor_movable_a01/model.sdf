@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="sign_floor_movable_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 -0.0130 0.2502 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3849 0.4109 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>0.0000 -0.0000 0.8985 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.2540 0.0917 0.7966</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://sign_floor_movable_a01/meshes/sign_floor_movable_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

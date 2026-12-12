@@ -1,0 +1,322 @@
+{
+  "01_warehouse": {
+    "title": "01 Distribution Warehouse",
+    "subtitle": "TB3 Nav2 Multi-Aisle + CF2.1BL Figure-8 Patrol",
+    "map_yaml": "maps/01_warehouse.yaml",
+    "map_pgm": "maps/01_warehouse.pgm",
+    "world_size": [
+      10.2,
+      8.0,
+      3.3
+    ],
+    "tb3_spawn": [
+      -3.65,
+      -0.45,
+      -1.57
+    ],
+    "cf_spawn": [
+      2.95,
+      0.0,
+      3.14
+    ],
+    "tb3_waypoints": [
+      [
+        -3.45,
+        -1.65,
+        0.0
+      ],
+      [
+        -0.9,
+        -1.55,
+        0.0
+      ],
+      [
+        1.35,
+        -1.55,
+        1.57
+      ],
+      [
+        1.35,
+        1.65,
+        3.14
+      ],
+      [
+        -1.3,
+        1.7,
+        3.14
+      ]
+    ],
+    "cf_pattern": {
+      "name": "Figure-8 Dock Patrol",
+      "type": "figure8",
+      "center": [
+        2.2,
+        -0.15,
+        1.62
+      ],
+      "rx": 0.95,
+      "ry": 1.05,
+      "rz": 0.16,
+      "period": 18.0,
+      "phase": 0.45
+    },
+    "tb3_min_clearance_m": 0.35,
+    "cf_min_clearance_m": 0.482
+  },
+  "02_hospital": {
+    "title": "02 Clinical Ward & Nurse Hub",
+    "subtitle": "TB3 Nav2 Corridor Loop + CF2.1BL Oval Ward Patrol",
+    "map_yaml": "maps/02_hospital.yaml",
+    "map_pgm": "maps/02_hospital.pgm",
+    "world_size": [
+      10.0,
+      7.8,
+      3.0
+    ],
+    "tb3_spawn": [
+      -3.05,
+      -1.35,
+      0.0
+    ],
+    "cf_spawn": [
+      3.15,
+      -1.95,
+      3.14
+    ],
+    "tb3_waypoints": [
+      [
+        -3.15,
+        0.05,
+        0.0
+      ],
+      [
+        -1.2,
+        0.15,
+        0.0
+      ],
+      [
+        1.85,
+        0.1,
+        0.0
+      ],
+      [
+        3.25,
+        -0.75,
+        -1.57
+      ],
+      [
+        1.2,
+        -2.55,
+        3.14
+      ]
+    ],
+    "cf_pattern": {
+      "name": "Elevated Oval Ward Patrol",
+      "type": "oval",
+      "center": [
+        0.15,
+        -1.1,
+        1.75
+      ],
+      "rx": 2.15,
+      "ry": 0.85,
+      "rz": 0.14,
+      "period": 19.0,
+      "phase": -0.55
+    },
+    "tb3_min_clearance_m": 0.6,
+    "cf_min_clearance_m": 0.348
+  },
+  "03_office": {
+    "title": "03 Studio Office & Glass Room",
+    "subtitle": "TB3 Nav2 Island-to-Suite + CF2.1BL Wave Figure-8",
+    "map_yaml": "maps/03_office.yaml",
+    "map_pgm": "maps/03_office.pgm",
+    "world_size": [
+      9.6,
+      7.6,
+      2.9
+    ],
+    "tb3_spawn": [
+      -3.3,
+      -2.25,
+      0.0
+    ],
+    "cf_spawn": [
+      0.65,
+      -2.55,
+      1.57
+    ],
+    "tb3_waypoints": [
+      [
+        -0.85,
+        -2.3,
+        0.0
+      ],
+      [
+        0.85,
+        -2.1,
+        1.57
+      ],
+      [
+        0.65,
+        0.35,
+        1.57
+      ],
+      [
+        0.65,
+        2.25,
+        3.14
+      ],
+      [
+        -2.2,
+        2.35,
+        3.14
+      ]
+    ],
+    "cf_pattern": {
+      "name": "Studio Wave Figure-8",
+      "type": "figure8",
+      "center": [
+        -0.35,
+        -1.35,
+        1.72
+      ],
+      "rx": 1.75,
+      "ry": 0.8,
+      "rz": 0.15,
+      "period": 19.0,
+      "phase": 0.48
+    },
+    "tb3_min_clearance_m": 0.4,
+    "cf_min_clearance_m": 0.666
+  },
+  "04_workshop_lab": {
+    "title": "04 Robotics MoCap Lab & Cell",
+    "subtitle": "TB3 Nav2 Truss-to-Cell + CF2.1BL 3D Vertical Helix",
+    "map_yaml": "maps/04_workshop_lab.yaml",
+    "map_pgm": "maps/04_workshop_lab.pgm",
+    "world_size": [
+      9.8,
+      7.8,
+      3.1
+    ],
+    "tb3_spawn": [
+      -1.75,
+      -0.15,
+      0.0
+    ],
+    "cf_spawn": [
+      0.05,
+      0.05,
+      0.0
+    ],
+    "tb3_waypoints": [
+      [
+        0.1,
+        -0.35,
+        -1.57
+      ],
+      [
+        0.05,
+        -2.0,
+        3.14
+      ],
+      [
+        -3.2,
+        -1.95,
+        1.57
+      ],
+      [
+        -3.2,
+        1.35,
+        0.0
+      ],
+      [
+        -0.85,
+        1.75,
+        0.0
+      ]
+    ],
+    "cf_pattern": {
+      "name": "MoCap 3D Vertical Helix",
+      "type": "helix",
+      "center": [
+        -0.95,
+        -0.15,
+        1.55
+      ],
+      "rx": 0.95,
+      "ry": 0.75,
+      "rz": 0.32,
+      "period": 19.0,
+      "phase": 0.18
+    },
+    "tb3_min_clearance_m": 0.4,
+    "cf_min_clearance_m": 1.014
+  },
+  "05_cafe_lounge": {
+    "title": "05 Boutique Cafe & Bistro",
+    "subtitle": "TB3 Nav2 Bistro Floor + CF2.1BL Clerestory Figure-8",
+    "map_yaml": "maps/05_cafe_lounge.yaml",
+    "map_pgm": "maps/05_cafe_lounge.pgm",
+    "world_size": [
+      9.2,
+      7.4,
+      2.9
+    ],
+    "tb3_spawn": [
+      -1.45,
+      -0.55,
+      0.0
+    ],
+    "cf_spawn": [
+      3.15,
+      -0.35,
+      3.14
+    ],
+    "tb3_waypoints": [
+      [
+        0.05,
+        -0.65,
+        0.0
+      ],
+      [
+        1.6,
+        -0.55,
+        -0.3
+      ],
+      [
+        3.35,
+        -0.25,
+        1.57
+      ],
+      [
+        3.2,
+        1.55,
+        3.14
+      ],
+      [
+        0.35,
+        1.7,
+        3.14
+      ]
+    ],
+    "cf_pattern": {
+      "name": "Bistro Clerestory Figure-8",
+      "type": "figure8",
+      "center": [
+        0.65,
+        -0.65,
+        1.62
+      ],
+      "rx": 1.8,
+      "ry": 0.85,
+      "rz": 0.15,
+      "period": 19.0,
+      "phase": 1.35
+    },
+    "tb3_min_clearance_m": 0.776,
+    "cf_min_clearance_m": 0.612
+  }
+}

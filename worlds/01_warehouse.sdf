@@ -1,0 +1,222 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="01_warehouse">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+
+    <scene>
+      <ambient>0.28 0.28 0.28 1.0</ambient>
+      <background>0.74 0.81 0.88 1.0</background>
+      <shadows>true</shadows>
+      <grid>false</grid>
+    </scene>
+
+    <light type="directional" name="Sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 12 0 0 0</pose>
+      <diffuse>0.550 0.539 0.517 1</diffuse>
+      <specular>0.15 0.15 0.15 1</specular>
+      <attenuation><range>1000</range><constant>0.9</constant><linear>0.01</linear><quadratic>0.001</quadratic></attenuation>
+      <direction>-0.2777 0.4384 -0.8548</direction>
+    </light>
+    <light type="point" name="pt_CeilingLight_0_1">
+      <cast_shadows>false</cast_shadows>
+      <pose>-2.5500 -1.7600 3.8000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_1_2">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.5500 -1.7600 3.8000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_2_3">
+      <cast_shadows>false</cast_shadows>
+      <pose>-2.5500 1.7600 3.8000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_3_4">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.5500 1.7600 3.8000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+
+    <include>
+      <uri>model://01_warehouse_structure</uri>
+      <name>01_warehouse_structure</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://fixture_ceilingLamp_tube_a02</uri>
+      <name>fixture_ceilingLamp_tube_a02_00</name>
+      <pose>-1.2000 -1.6972 2.8186 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://fixture_ceilingLamp_tube_a02</uri>
+      <name>fixture_ceilingLamp_tube_a02_01</name>
+      <pose>-1.2000 1.7028 2.8186 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://rack_h3m_s01</uri>
+      <name>rack_h3m_s01_00</name>
+      <pose>-1.0500 0.1713 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://crate_blue_a01</uri>
+      <name>crate_blue_a01_00</name>
+      <pose>-2.1000 0.0500 1.1999 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://crate_yellow_a01</uri>
+      <name>crate_yellow_a01_00</name>
+      <pose>-1.3500 0.0500 1.2000 0.0000 0.0000 0.0698</pose>
+    </include>
+    <include>
+      <uri>model://crate_red_a01</uri>
+      <name>crate_red_a01_00</name>
+      <pose>-0.6000 0.0500 1.1988 0.0000 0.0000 -0.0524</pose>
+    </include>
+    <include>
+      <uri>model://box_cardboard_a01</uri>
+      <name>box_cardboard_a01_00</name>
+      <pose>0.1500 0.0500 1.2000 0.0000 0.0000 0.1047</pose>
+    </include>
+    <include>
+      <uri>model://rack_h3m_s01</uri>
+      <name>rack_h3m_s01_01</name>
+      <pose>-1.0500 3.4213 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://crate_green_a01</uri>
+      <name>crate_green_a01_00</name>
+      <pose>-2.0000 3.3000 1.1985 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://box_corrugated_brown_b07</uri>
+      <name>box_corrugated_brown_b07_00</name>
+      <pose>-1.2999 3.2999 1.2000 0.0000 0.0000 0.2618</pose>
+    </include>
+    <include>
+      <uri>model://box_cardboard_b01</uri>
+      <name>box_cardboard_b01_00</name>
+      <pose>-0.6500 3.3000 1.1988 0.0000 0.0000 -0.1396</pose>
+    </include>
+    <include>
+      <uri>model://crate_blue_a01</uri>
+      <name>crate_blue_a01_01</name>
+      <pose>0.1500 3.3000 1.1999 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://pallet_a01</uri>
+      <name>pallet_a01_00</name>
+      <pose>-3.9500 -3.3500 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://crate_red_a01</uri>
+      <name>crate_red_a01_01</name>
+      <pose>-4.1500 -3.3500 0.2075 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://box_corrugated_brown_b07</uri>
+      <name>box_corrugated_brown_b07_01</name>
+      <pose>-3.6499 -3.3501 0.2087 0.0000 0.0000 0.1745</pose>
+    </include>
+    <include>
+      <uri>model://pallet_composition_a13</uri>
+      <name>pallet_composition_a13_00</name>
+      <pose>-2.3500 -3.2590 -0.0004 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://pallet_a01</uri>
+      <name>pallet_a01_01</name>
+      <pose>-0.5500 -3.3500 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://crate_yellow_a01</uri>
+      <name>crate_yellow_a01_01</name>
+      <pose>-0.8000 -3.3500 0.2086 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://box_cardboard_a01</uri>
+      <name>box_cardboard_a01_01</name>
+      <pose>-0.2000 -3.3500 0.2087 0.0000 0.0000 -0.0873</pose>
+    </include>
+    <include>
+      <uri>model://palletJack_heavyDuty_a01</uri>
+      <name>palletJack_heavyDuty_a01_00</name>
+      <pose>0.5858 -3.1500 0.0000 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://table_packing_heavyduty_c01</uri>
+      <name>table_packing_heavyduty_c01_00</name>
+      <pose>3.9500 2.8500 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://box_cardboard_b01</uri>
+      <name>box_cardboard_b01_01</name>
+      <pose>3.7000 2.8500 0.9538 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://box_corrugated_brown_b07</uri>
+      <name>box_corrugated_brown_b07_02</name>
+      <pose>4.3501 2.8499 0.9550 0.0000 0.0000 0.2094</pose>
+    </include>
+    <include>
+      <uri>model://pallet_composition_a13</uri>
+      <name>pallet_composition_a13_01</name>
+      <pose>4.1590 -2.8500 -0.0004 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://handTruck_convertible_aluminum_a02</uri>
+      <name>handTruck_convertible_aluminum_a02_00</name>
+      <pose>2.5000 3.7070 0.0000 0.0000 0.0000 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://drum_plastic_blue_a01</uri>
+      <name>drum_plastic_blue_a01_00</name>
+      <pose>4.5500 -1.7500 -0.0003 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://drum_plastic_blue_a01</uri>
+      <name>drum_plastic_blue_a01_01</name>
+      <pose>4.5500 -1.2500 -0.0003 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://barrier_fence_metal_a02</uri>
+      <name>barrier_fence_metal_a02_00</name>
+      <pose>2.2500 1.0500 -0.0001 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://barrier_fence_metal_a02</uri>
+      <name>barrier_fence_metal_a02_01</name>
+      <pose>2.2500 -2.0500 -0.0001 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://construction_trafficCone_18inch_a01</uri>
+      <name>construction_trafficCone_18inch_a01_00</name>
+      <pose>-3.9500 -1.5500 -0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://construction_trafficCone_18inch_a01</uri>
+      <name>construction_trafficCone_18inch_a01_01</name>
+      <pose>1.8500 -2.5500 -0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+  </world>
+</sdf>

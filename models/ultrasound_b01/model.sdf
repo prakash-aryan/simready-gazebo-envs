@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="ultrasound_b01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.1222 -0.0001 0.1758 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3644 0.3785 0.3516</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://ultrasound_b01/meshes/ultrasound_b01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

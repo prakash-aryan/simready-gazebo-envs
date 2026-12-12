@@ -1,0 +1,177 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="04_workshop_lab">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+
+    <scene>
+      <ambient>0.28 0.28 0.28 1.0</ambient>
+      <background>0.74 0.81 0.88 1.0</background>
+      <shadows>true</shadows>
+      <grid>false</grid>
+    </scene>
+
+    <light type="directional" name="Sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 12 0 0 0</pose>
+      <diffuse>0.550 0.539 0.517 1</diffuse>
+      <specular>0.15 0.15 0.15 1</specular>
+      <attenuation><range>1000</range><constant>0.9</constant><linear>0.01</linear><quadratic>0.001</quadratic></attenuation>
+      <direction>-0.2777 0.4384 -0.8548</direction>
+    </light>
+    <light type="point" name="pt_CeilingLight_0_1">
+      <cast_shadows>false</cast_shadows>
+      <pose>-2.4500 -1.7160 3.6000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_1_2">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.4500 -1.7160 3.6000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_2_3">
+      <cast_shadows>false</cast_shadows>
+      <pose>-2.4500 1.7160 3.6000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="pt_CeilingLight_3_4">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.4500 1.7160 3.6000 0 0 0</pose>
+      <diffuse>0.220 0.213 0.202 1</diffuse>
+      <specular>0.08 0.08 0.08 1</specular>
+      <attenuation><range>14</range><constant>0.6</constant><linear>0.06</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+
+    <include>
+      <uri>model://04_workshop_lab_structure</uri>
+      <name>04_workshop_lab_structure</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://furniture_workbench_modular_a01</uri>
+      <name>furniture_workbench_modular_a01_00</name>
+      <pose>-2.9296 2.9446 -0.0000 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://equipment_bench_vise_a01</uri>
+      <name>equipment_bench_vise_a01_00</name>
+      <pose>-3.9958 3.1497 0.8999 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://computer_monitor_office_a01</uri>
+      <name>computer_monitor_office_a01_00</name>
+      <pose>-3.2500 3.4500 0.9000 0.0000 0.0000 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://furniture_highstool_a01</uri>
+      <name>furniture_highstool_a01_00</name>
+      <pose>-3.6500 2.3500 -0.0008 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://furniture_workbench_modular_a01</uri>
+      <name>furniture_workbench_modular_a01_01</name>
+      <pose>1.6704 2.9446 -0.0000 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://crate_blue_a01</uri>
+      <name>crate_blue_a01_00</name>
+      <pose>0.9500 3.2500 0.8999 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://furniture_highstool_a01</uri>
+      <name>furniture_highstool_a01_01</name>
+      <pose>0.9500 2.3500 -0.0008 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://cabinet_drum_flammable_a02</uri>
+      <name>cabinet_drum_flammable_a02_00</name>
+      <pose>2.7581 3.3000 0.0000 0.0000 0.0000 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://fireExtinguisher_abc_a03</uri>
+      <name>fireExtinguisher_abc_a03_00</name>
+      <pose>3.6571 3.5860 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://conveyor_belt_a02</uri>
+      <name>conveyor_belt_a02_00</name>
+      <pose>2.3028 -0.2856 -0.0001 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://table_metal_a02</uri>
+      <name>table_metal_a02_00</name>
+      <pose>4.0968 -1.6507 0.0000 0.0000 0.0000 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://crate_green_a01</uri>
+      <name>crate_green_a01_00</name>
+      <pose>4.1000 -2.0500 0.8435 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://box_cardboard_a01</uri>
+      <name>box_cardboard_a01_00</name>
+      <pose>4.1000 -1.2500 0.8450 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://barrier_fence_metal_a02</uri>
+      <name>barrier_fence_metal_a02_00</name>
+      <pose>1.7500 0.1500 -0.0001 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://barrier_fence_metal_a02</uri>
+      <name>barrier_fence_metal_a02_01</name>
+      <pose>1.7500 -1.2500 -0.0001 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://equipment_mechanic_tool_cart_g01</uri>
+      <name>equipment_mechanic_tool_cart_g01_00</name>
+      <pose>-3.8258 -3.2570 -0.0005 0.0000 0.0000 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://equipment_utility_cart_e01</uri>
+      <name>equipment_utility_cart_e01_00</name>
+      <pose>-1.6758 -3.2500 -0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://crate_yellow_a01</uri>
+      <name>crate_yellow_a01_00</name>
+      <pose>-1.6500 -3.2500 0.9050 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://handTruck_convertible_aluminum_a02</uri>
+      <name>handTruck_convertible_aluminum_a02_00</name>
+      <pose>0.3500 -3.6570 0.0000 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://cleaning_wetFloorSign_folding_a01</uri>
+      <name>cleaning_wetFloorSign_folding_a01_00</name>
+      <pose>1.8500 -2.9500 -0.0002 0.0000 0.0000 0.4363</pose>
+    </include>
+    <include>
+      <uri>model://drum_plastic_blue_a01</uri>
+      <name>drum_plastic_blue_a01_00</name>
+      <pose>-4.4500 0.8500 -0.0003 0.0000 0.0000 0.0000</pose>
+    </include>
+    <include>
+      <uri>model://drum_plastic_blue_a01</uri>
+      <name>drum_plastic_blue_a01_01</name>
+      <pose>-4.4500 0.3000 -0.0003 0.0000 0.0000 0.0000</pose>
+    </include>
+  </world>
+</sdf>

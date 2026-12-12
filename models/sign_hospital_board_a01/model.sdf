@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="sign_hospital_board_a01">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 0.5928 0.2232 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0300 0.8144 0.4410</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>-0.0000 -0.5928 0.2232 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0300 0.8144 0.4410</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>0.0000 0.6684 0.6241 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0300 0.6756 0.3608</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>0.0000 -0.6684 0.6241 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0300 0.6756 0.3608</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://sign_hospital_board_a01/meshes/sign_hospital_board_a01.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

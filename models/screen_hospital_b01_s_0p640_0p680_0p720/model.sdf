@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="screen_hospital_b01_s_0p640_0p680_0p720">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>1.0311 -1.0307 0.2843 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.0619 0.2481 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>1.0311 0.9542 0.2843 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.0619 0.2481 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_2">
+        <pose>1.9475 -0.0383 0.2843 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.2291 1.7368 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_3">
+        <pose>1.0363 -0.9914 1.5271 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.0727 0.2449 1.9857</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_4">
+        <pose>1.0363 0.9675 1.5271 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.0727 0.2449 1.9857</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_5">
+        <pose>1.9575 -0.0119 1.5271 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.2303 1.7141 1.9857</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://screen_hospital_b01_s_0p640_0p680_0p720/meshes/screen_hospital_b01_s_0p640_0p680_0p720.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

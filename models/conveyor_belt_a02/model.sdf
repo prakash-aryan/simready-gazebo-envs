@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="conveyor_belt_a02">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>1.0575 1.0306 0.2501 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.0801 2.0613 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>1.0472 1.0306 0.8333 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>2.1007 2.0612 0.6663</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://conveyor_belt_a02/meshes/conveyor_belt_a02.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

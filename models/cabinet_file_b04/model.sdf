@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="cabinet_file_b04">
+    <static>true</static>
+    <link name="link">
+      <collision name="col_0">
+        <pose>0.0000 -0.0000 0.2500 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3731 0.5284 0.5000</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="col_1">
+        <pose>0.0000 -0.0000 1.2501 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3731 0.5284 1.5003</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://cabinet_file_b04/meshes/cabinet_file_b04.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>
